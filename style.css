@@ -425,7 +425,7 @@ footer {
             position: fixed;
             top: -100%;
             right: 0;
-            height: 350px;
+            height: 360px;
             background: #ffffff;
             display: flex;
             flex-direction: column;
