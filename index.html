@@ -8,113 +8,116 @@
         <script src="script.js" defer></script>
     </head>
     <body>
-        <header>
-            <a href="#top">
-                <img src="images/logo/logo0.svg" alt="" class="logo" />
-            </a>
-            <div class="menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul>
-                <li><a href="#time">営業時間</a></li>
-                <li><a href="#guide">館内案内</a></li>
-                <li><a href="#access">アクセス</a></li>
-            </ul>
-        </header>
-        <section class="top" id="top">
-            <div class="imgs">
-                <div class="img"><img src="images/bg1.jpg" alt="" /></div>
-                <div class="img"><img src="images/bg2.jpg" alt="" /></div>
-                <div class="img"><img src="images/bg3.jpg" alt="" /></div>
-                <div class="img"><img src="images/bg4.jpg" alt="" /></div>
-                <div class="img"><img src="images/bg5.jpg" alt="" /></div>
-            </div>
-            <div class="dots">
-                <div class="dot"></div>
-                <div class="dot" style="--i: 1"></div>
-                <div class="dot" style="--i: 2"></div>
-                <div class="dot" style="--i: 3"></div>
-                <div class="dot" style="--i: 4"></div>
-            </div>
-        </section>
-        <section class="time" id="time">
-            <div class="cards">
-                <div class="card">
-                    <h3>本日の営業時間</h3>
-                    <hr />
-                    <div class="column">
-                        <div>
-                            <p class="time">10:00 - 17:00</p>
-                            <p>(入場は16:30まで)</p>
-                        </div>
-                        <button class="ticket">チケット販売中</button>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="images/icon/calendar.svg" alt="" />
-                    <h3>本日の開催イベント</h3>
+        <div class="loader"></div>
+        <div class="container">
+            <header>
+                <a href="#top">
+                    <img src="images/logo/logo0.svg" alt="" class="logo" />
+                </a>
+                <div class="menu">
+                    <span></span>
+                    <span></span>
                     <span></span>
                 </div>
-            </div>
-        </section>
-        <section class="guide" id="guide">
-            <img src="images/wave_white.png" alt="" class="wave" />
-            <div class="wrapper">
-                <h3><span></span>料金案内</h3>
-                <div class="card">
-                    <div>
-                        <p class="human">大人</p>
-                        <p>1350円(税込)</p>
+                <ul>
+                    <li><a href="#time">営業時間</a></li>
+                    <li><a href="#guide">館内案内</a></li>
+                    <li><a href="#access">アクセス</a></li>
+                </ul>
+            </header>
+            <section class="top" id="top">
+                <div class="imgs">
+                    <div class="img"><img src="images/bg1.jpg" alt="" /></div>
+                    <div class="img"><img src="images/bg2.jpg" alt="" /></div>
+                    <div class="img"><img src="images/bg3.jpg" alt="" /></div>
+                    <div class="img"><img src="images/bg4.jpg" alt="" /></div>
+                    <div class="img"><img src="images/bg5.jpg" alt="" /></div>
+                </div>
+                <div class="dots">
+                    <div class="dot"></div>
+                    <div class="dot" style="--i: 1"></div>
+                    <div class="dot" style="--i: 2"></div>
+                    <div class="dot" style="--i: 3"></div>
+                    <div class="dot" style="--i: 4"></div>
+                </div>
+            </section>
+            <section class="time" id="time">
+                <div class="cards">
+                    <div class="card">
+                        <h3>本日の営業時間</h3>
+                        <hr />
+                        <div class="column">
+                            <div>
+                                <p class="time">10:00 - 17:00</p>
+                                <p>(入場は16:30まで)</p>
+                            </div>
+                            <button class="ticket">チケット販売中</button>
+                        </div>
                     </div>
-                    <hr />
-                    <div>
-                        <p class="human">小・中学生</p>
-                        <p>600円(税込)</p>
-                    </div>
-                    <hr />
-                    <div>
-                        <p class="human">幼児</p>
-                        <p>300円(税込)</p>
+                    <div class="card">
+                        <img src="images/icon/calendar.svg" alt="" />
+                        <h3>本日の開催イベント</h3>
+                        <span></span>
                     </div>
                 </div>
-            </div>
-        </section>
-        <section class="access" id="access">
-            <img src="images/wave_blue.png" alt="" class="wave" />
-            <div class="title">
-                <h3><span></span>アクセス</h3>
-                <span>access</span>
-            </div>
-            <div class="map">
-                <div class="map_img">
-                    <img src="images/map.png" alt="" />
-                </div>
-                <div class="box">
-                    <div>
-                        <p>電車でお越しの方<br />汐見駅 南口より徒歩約15分</p>
+            </section>
+            <section class="guide" id="guide">
+                <img src="images/wave_white.png" alt="" class="wave" />
+                <div class="wrapper">
+                    <h3><span></span>料金案内</h3>
+                    <div class="card">
+                        <div>
+                            <p class="human">大人</p>
+                            <p>1350円(税込)</p>
+                        </div>
+                        <hr />
+                        <div>
+                            <p class="human">小・中学生</p>
+                            <p>600円(税込)</p>
+                        </div>
+                        <hr />
+                        <div>
+                            <p class="human">幼児</p>
+                            <p>300円(税込)</p>
+                        </div>
                     </div>
-                    <div>
-                        <p>所在地: 汐見市浜町2丁目4-1</p>
+                </div>
+            </section>
+            <section class="access" id="access">
+                <img src="images/wave_blue.png" alt="" class="wave" />
+                <div class="title">
+                    <h3><span></span>アクセス</h3>
+                    <span>access</span>
+                </div>
+                <div class="map">
+                    <div class="map_img">
+                        <img src="images/map.png" alt="" />
                     </div>
-                    <div>
-                        <p>TEL: 000-0000-0000</p>
+                    <div class="box">
+                        <div>
+                            <p>電車でお越しの方<br />汐見駅 南口より徒歩約15分</p>
+                        </div>
+                        <div>
+                            <p>所在地: 汐見市浜町2丁目4-1</p>
+                        </div>
+                        <div>
+                            <p>TEL: 000-0000-0000</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
-        <footer>
-            <div class="column">
-                <img src="images/logo/logo0.svg" alt="" />
-                <div>
-                    <p>
-                        〒000-0000 汐見市浜町2丁目4-1 <br />
-                        TEL: 000-0000-0000
-                    </p>
+            </section>
+            <footer>
+                <div class="column">
+                    <img src="images/logo/logo0.svg" alt="" />
+                    <div>
+                        <p>
+                            〒000-0000 汐見市浜町2丁目4-1 <br />
+                            TEL: 000-0000-0000
+                        </p>
+                    </div>
                 </div>
-            </div>
-            <p class="copy">© 2026 Shiomi Aquarium. All Rights Reserved.</p>
-        </footer>
+                <p class="copy">© 2026 Shiomi Aquarium. All Rights Reserved.</p>
+            </footer>
+        </div>
     </body>
 </html>
