@@ -235,7 +235,7 @@ button.ticket::after {
 }
 /* time */
 section.guide {
-    background: #397d98;
+    background: var(--head);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -646,7 +646,7 @@ footer {
         background-color: #c8c8c8;
     }
 }
-
+/* loading */
 .loader {
     position: fixed;
     top: 0;
@@ -677,3 +677,4 @@ footer {
         z-index: -10;
     }
 }
+/* loading */
